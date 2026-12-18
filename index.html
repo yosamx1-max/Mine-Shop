@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ماین | MINECRAFT SHOP</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+:root{--red:#ed3548;--green:#32c879;--dark:#101714;--panel:#17211c;--muted:#9ba99f;--line:#2a3a31}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0d1410;color:#f2f7f3;font-family:'Vazirmatn',Tahoma,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 15% 15%,#ed35481b,transparent 35%),radial-gradient(ellipse at 85% 50%,#32c87919,transparent 34%),linear-gradient(135deg,#0d1410,#101a14 55%,#111511)}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.12;background-image:linear-gradient(#7b9b851c 1px,transparent 1px),linear-gradient(90deg,#7b9b851c 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+header{height:78px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff0d;background:#101914d9;backdrop-filter:blur(16px);position:sticky;top:0;z-index:20}
+.brand{font-size:21px;font-weight:900;letter-spacing:1px}.brand i{font-style:normal;color:var(--green)}nav{display:flex;gap:28px}nav a{color:#aab8ae;text-decoration:none;font-size:13px;font-weight:700;transition:.2s}nav a:hover{color:var(--green)}
+.cart-btn{border:1px solid #ffffff1b;background:#1a261f;color:white;border-radius:12px;padding:10px 15px;font:inherit;font-weight:800;cursor:pointer}.cart-btn b{background:var(--red);padding:2px 7px;border-radius:7px;margin-right:5px}
+.hero{max-width:1400px;margin:auto;padding:62px 7% 75px;min-height:590px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px}
+.badge{display:inline-flex;gap:8px;align-items:center;border:1px solid #32c87955;background:#32c87912;color:#62e49a;padding:8px 14px;border-radius:30px;font-size:12px;font-weight:800}
+h1{font-size:clamp(42px,6vw,74px);line-height:1.2;margin:20px 0 14px;font-weight:900;letter-spacing:-2px}h1 span{color:var(--green);text-shadow:0 0 30px #32c87955}
+.hero p{color:#a1afa5;line-height:2;font-size:15px;max-width:520px;margin:0 0 25px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;text-decoration:none;border-radius:12px;padding:13px 20px;font-size:13px;font-weight:900;transition:.25s}.btn-green{background:linear-gradient(120deg,#42dc89,#1da85e);color:#07150d;box-shadow:0 9px 28px #32c87935}.btn-green:hover{transform:translateY(-4px);box-shadow:0 15px 35px #32c87955}.btn-outline{border:1px solid #ffffff22;color:#e5eee7;background:#ffffff08}
+.hero-meta{display:flex;gap:25px;margin-top:35px}.meta strong{display:block;font-size:22px}.meta small{font-size:11px;color:#89988e}
+.logo-stage{height:420px;display:grid;place-items:center;position:relative}.ring{width:330px;height:330px;border-radius:50%;position:absolute;border:1px solid #32c87955;box-shadow:0 0 45px #32c87914,inset 0 0 40px #ed35480c;animation:spin 14s linear infinite}.ring:before,.ring:after{content:"";position:absolute;inset:15px;border-radius:50%;border:1px dashed #ed354877}.ring:after{inset:-18px;border-color:#32c8793b;animation:spin 20s linear infinite reverse}
+.ring-dot{position:absolute;width:13px;height:13px;border-radius:50%;background:var(--red);box-shadow:0 0 18px var(--red);top:45px;left:45px}
+.mine-circle{width:230px;height:230px;border-radius:50%;display:grid;place-items:center;position:relative;background:radial-gradient(circle at 30% 25%,#263d2e,#121c16 68%);border:3px solid #45d98a;box-shadow:0 0 0 9px #32c87912,0 0 55px #32c87944,inset 0 0 35px #ed354822;animation:levitate 4s ease-in-out infinite}
+.mine-circle:before{content:"";position:absolute;inset:10px;border-radius:50%;border:1px solid #ed3548aa;animation:pulse 2.8s ease-in-out infinite}
+.mine-circle span{font-size:67px;font-weight:900;letter-spacing:-4px;color:#f4fff7;text-shadow:0 0 25px #32c87999,4px 4px 0 #167342;z-index:1}
+.particle{position:absolute;color:var(--green);font-size:24px;animation:blink 2s infinite}.p1{top:45px;right:12%}.p2{bottom:65px;left:12%;color:var(--red);animation-delay:.7s}.p3{top:100px;left:13%;animation-delay:1.2s}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes levitate{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-15px) scale(1.025)}}@keyframes pulse{50%{transform:scale(1.04);opacity:.45}}@keyframes blink{50%{opacity:.2;transform:scale(.7) rotate(45deg)}}
+.section{max-width:1400px;margin:auto;padding:62px 7%}.section-title{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:26px}.section h2{font-size:31px;margin:0 0 6px;font-weight:900}.section-title p{margin:0;color:#8f9e94;font-size:13px}
+.tools{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:22px}.search{flex:1;min-width:190px;background:#141e18;border:1px solid var(--line);border-radius:12px;padding:12px 15px;color:white;font:inherit;outline:none}.search:focus{border-color:#32c879;box-shadow:0 0 0 3px #32c8791c}.filter{background:#141e18;border:1px solid var(--line);color:#aebbb2;border-radius:11px;padding:10px 15px;font:inherit;font-size:12px;font-weight:800;cursor:pointer}.filter.active{color:#08150d;background:var(--green);border-color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{background:linear-gradient(145deg,#19251e,#131c17);border:1px solid #ffffff12;border-radius:18px;padding:19px;min-height:215px;position:relative;overflow:hidden;transition:.28s}.card:before{content:"";position:absolute;width:150px;height:150px;border-radius:50%;background:#32c8790c;top:-95px;left:-65px;transition:.3s}.card:nth-child(even):before{background:#ed354812}.card:hover{transform:translateY(-7px);border-color:#32c87977;box-shadow:0 18px 35px #0005}.card:hover:before{transform:scale(1.5)}
+.card-icon{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:24px;background:#32c87917;border:1px solid #32c87925;margin-bottom:17px;position:relative}.card:nth-child(even) .card-icon{background:#ed354817;border-color:#ed354825}
+.tag{position:absolute;top:19px;left:17px;font-size:10px;font-weight:800;color:#62df99;background:#32c87915;padding:5px 9px;border-radius:20px}.card:nth-child(even) .tag{color:#ff8792;background:#ed354815}
+.card h3{font-size:14px;margin:0 0 7px;position:relative}.desc{font-size:11px;color:#84938a;margin:0 0 17px;position:relative}.buyrow{display:flex;justify-content:space-between;align-items:center;position:relative}.price{font-size:17px;font-weight:900;color:#58df94}.price small{font-size:10px;color:#84938a;font-weight:500}.add{width:35px;height:35px;border:0;border-radius:11px;background:#32c879;color:#07150d;font-size:22px;cursor:pointer;transition:.2s}.add:hover{background:#ed3548;color:white;transform:rotate(90deg)}
+.empty{display:none;text-align:center;padding:35px;color:#829187}
+footer{padding:28px 7%;border-top:1px solid #ffffff12;display:flex;justify-content:space-between;gap:15px;color:#7e8d83;font-size:11px;background:#0c130f}
+.cart-modal{position:fixed;inset:0;background:#020805bb;backdrop-filter:blur(8px);z-index:50;display:none;align-items:center;justify-content:center;padding:18px}.cart-modal.open{display:flex;animation:fade .2s}
+.cart-panel{width:min(560px,100%);max-height:85vh;overflow:auto;background:#17231b;border:1px solid #3b5946;border-radius:23px;padding:23px;box-shadow:0 25px 80px #0009;animation:pop .25s}
+.cart-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.cart-head h2{margin:0;font-size:22px}.close{width:38px;height:38px;border:0;border-radius:11px;background:#26362b;color:white;font-size:22px;cursor:pointer}
+.cart-items{display:grid;gap:10px}.cart-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px;border:1px solid #ffffff12;border-radius:13px;background:#101a14}.cart-item strong{display:block;font-size:13px}.cart-item small{color:#8e9e93}.remove{border:0;border-radius:9px;padding:8px 11px;background:#ed35481c;color:#ff8792;font:inherit;font-size:11px;font-weight:800;cursor:pointer}.cart-empty{text-align:center;padding:32px;color:#87968c}.total{display:flex;justify-content:space-between;border-top:1px solid #ffffff18;margin-top:17px;padding-top:16px;font-weight:800}.total strong{font-size:20px;color:#5ee29a}.pay{display:block;text-align:center;margin-top:17px;padding:14px;border-radius:13px;background:linear-gradient(120deg,#40d985,#1aa75d);color:#06140b;text-decoration:none;font-weight:900}.hint{text-align:center;color:#8d9c92;font-size:11px;line-height:1.9}.checkout{display:block;width:100%;margin-top:14px;padding:14px;border:0;border-radius:13px;background:linear-gradient(120deg,#ed4657,#bd2337);color:white;text-align:center;text-decoration:none;font:inherit;font-weight:900;font-size:14px;box-shadow:0 9px 24px #ed354833;transition:.2s}.checkout:hover{transform:translateY(-3px);box-shadow:0 14px 28px #ed354855}.hint b{color:#65df98}
+.toast{position:fixed;bottom:22px;left:22px;background:#e9fff1;color:#102017;padding:13px 18px;border-radius:12px;opacity:0;transform:translateY(15px);transition:.25s;pointer-events:none;z-index:70;font-size:12px;font-weight:800}.toast.show{opacity:1;transform:none}
+@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
+@media(max-width:950px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){header{height:68px;padding:0 5%}nav{display:none}.hero{grid-template-columns:1fr;padding:40px 6% 45px;text-align:center}.hero p{margin-inline:auto}.actions,.hero-meta{justify-content:center}.logo-stage{height:330px;grid-row:1}.ring{transform:scale(.82)}.section{padding:48px 5%}.section-title{display:block}.section h2{font-size:27px}.grid{grid-template-columns:repeat(2,1fr);gap:11px}.card{padding:14px;min-height:210px}.card h3{font-size:13px}.price{font-size:15px}footer{padding:24px 5%;flex-direction:column}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand">◈ <span style="color:#f3f7f4">MINE</span><i> SHOP</i></div>
+ <nav><a href="#home">خانه</a><a href="#products">محصولات</a><a href="#about">درباره ماین</a></nav>
+ <button class="cart-btn" onclick="showCart()">سبد خرید <b id="count">۰</b></button>
+</header>
+<main>
+<section class="hero" id="home">
+ <div>
+  <span class="badge">✦ فروشگاه تخصصی ماینکرفت</span>
+  <h1>وارد دنیای<br><span>MINE</span> شو!</h1>
+  <p>اینجا دنیای اکانت‌های ماینکرفت و کیپ‌های خاصه. محصولت رو انتخاب کن، به سبد خرید اضافه کن و ماجراجویی خودت رو شروع کن!</p>
+  <div class="actions"><a class="btn btn-green" href="#products">مشاهده محصولات ←</a><a class="btn btn-outline" href="#about">بیشتر بدان</a></div>
+  <div class="hero-meta"><div class="meta"><strong>۱۰+</strong><small>محصول متنوع</small></div><div class="meta"><strong style="color:#ed5968">MINE</strong><small>دنیای ماینکرفت</small></div><div class="meta"><strong>24/7</strong><small>فروشگاه آنلاین</small></div></div>
+ </div>
+ <div class="logo-stage"><div class="ring"><i class="ring-dot"></i></div><span class="particle p1">✦</span><span class="particle p2">✧</span><span class="particle p3">✦</span><div class="mine-circle"><span>ماین</span></div></div>
+</section>
+<section class="section" id="products">
+ <div class="section-title"><div><h2>محصولات فروشگاه</h2><p>محصول موردنظرت رو پیدا کن و به سبد خرید اضافه کن.</p></div></div>
+ <div class="tools"><input class="search" id="search" placeholder="جست‌وجوی محصول..." oninput="render()"><button class="filter active" data-cat="همه" onclick="setCat(this)">همه</button><button class="filter" data-cat="اکانت" onclick="setCat(this)">اکانت</button><button class="filter" data-cat="کیپ" onclick="setCat(this)">کیپ</button><button class="filter" data-cat="سایر" onclick="setCat(this)">سایر</button></div>
+ <div class="grid" id="grid"></div><div class="empty" id="empty">محصولی پیدا نشد.</div>
+</section>
+<section class="section" id="about" style="padding-top:0"><div style="border:1px solid #32c87935;background:linear-gradient(110deg,#32c87912,#ed35480d);border-radius:19px;padding:25px"><h2 style="font-size:21px;margin:0 0 8px">به دنیای MINE خوش اومدی!</h2><p style="color:#9ba99f;font-size:13px;line-height:2;margin:0">فروشگاه ماین؛ انتخابی برای بازیکن‌هایی که دنبال تجربه متفاوت در Minecraft هستن.</p></div></section>
+</main>
+<footer><span>© 2026 MINE SHOP — تمامی حقوق محفوظ است.</span><span>ساخته‌شده برای عاشقان Minecraft ◈</span></footer>
+<div class="cart-modal" id="cartModal" onclick="if(event.target===this)closeCart()"><section class="cart-panel" role="dialog" aria-modal="true"><div class="cart-head"><h2>سبد خرید شما</h2><button class="close" onclick="closeCart()">×</button></div><div class="cart-items" id="cartItems"></div><div class="total"><span>مجموع</span><strong id="cartTotal">۰</strong></div><a class="checkout" href="https://rubika.ir/xashkan70" target="_blank" rel="noopener">ادامه و ثبت سفارش در روبیکا ↗</a><p class="hint">برای نهایی‌کردن سفارش، روی دکمه بالا بزن و به آیدی <b dir="ltr">@xashkan70</b> در روبیکا پیام بده.</p></section></div>
+<div class="toast" id="toast"></div>
+<script>
+const products=[
+{name:"اکانت نان اکسس",price:50,cat:"اکانت",icon:"🔑",desc:"Non-Access Account"},
+{name:"اکانت پرمیوم ساده",price:2000,cat:"اکانت",icon:"👑",desc:"Premium Simple"},
+{name:"اکانت پرمیوم فول اکسس",price:2250,cat:"اکانت",icon:"🛡️",desc:"Premium Full Access"},
+{name:"کیپ هیرو",price:1550,cat:"کیپ",icon:"🦸",desc:"Hero Cape"},
+{name:"کیپ منس",price:480,cat:"کیپ",icon:"⚔️",desc:"Mines Cape"},
+{name:"کیپ بیلدر",price:90,cat:"کیپ",icon:"🧱",desc:"Builder Cape"},
+{name:"کیپ هوم",price:90,cat:"کیپ",icon:"🏠",desc:"Home Cape"},
+{name:"کیپ کاپر",price:90,cat:"کیپ",icon:"🟠",desc:"Copper Cape"},
+{name:"کیپ اپتیفاین",price:15,cat:"کیپ",icon:"✨",desc:"OptiFine Cape"},
+{name:"پروفایل",price:55,cat:"سایر",icon:"🖼️",desc:"Profile Design"},
+{name:"اکانت تیرکس ۱",price: 790,cat:"اکانت",icon:"🌀",desc:"لول ۳۲۳ بدوارز فول کازمتیک"}
+];
+let category="همه",cart=[];
+function render(){const q=document.getElementById('search').value.trim().toLowerCase();const list=products.filter(p=>(category==="همه"||p.cat===category)&&(p.name.toLowerCase().includes(q)||p.desc.toLowerCase().includes(q)));document.getElementById('grid').innerHTML=list.map(p=>`<article class="card"><span class="tag">${p.cat}</span><div class="card-icon">${p.icon}</div><h3>${p.name}</h3><p class="desc">${p.desc}</p><div class="buyrow"><div class="price">${p.price.toLocaleString('fa-IR')} <small>تومان</small></div><button class="add" onclick="addToCart('${p.name}')">+</button></div></article>`).join('');document.getElementById('empty').style.display=list.length?'none':'block'}
+function setCat(btn){category=btn.dataset.cat;document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x===btn));render()}
+function addToCart(name){cart.push(name);document.getElementById('count').textContent=cart.length.toLocaleString('fa-IR');toast('به سبد خرید اضافه شد: '+name)}
+function showCart(){renderCart();document.getElementById('cartModal').classList.add('open');document.body.style.overflow='hidden'}
+function closeCart(){document.getElementById('cartModal').classList.remove('open');document.body.style.overflow=''}
+function removeItem(i){cart.splice(i,1);document.getElementById('count').textContent=cart.length.toLocaleString('fa-IR');renderCart()}
+function renderCart(){const box=document.getElementById('cartItems');if(!cart.length){box.innerHTML='<div class="cart-empty">سبد خریدت خالیه!<br>از محصولات ماین انتخاب کن.</div>';document.getElementById('cartTotal').textContent='۰ تومان';return}let total=0;box.innerHTML=cart.map((n,i)=>{const p=products.find(x=>x.name===n);total+=p.price;return `<div class="cart-item"><div><strong>${n}</strong><small>${p.price.toLocaleString('fa-IR')} تومان</small></div><button class="remove" onclick="removeItem(${i})">حذف</button></div>`}).join('');document.getElementById('cartTotal').textContent=total.toLocaleString('fa-IR')+' تومان'}
+let t;function toast(s){const e=document.getElementById('toast');e.textContent=s;e.classList.add('show');clearTimeout(t);t=setTimeout(()=>e.classList.remove('show'),2300)}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCart()});render();
+</script>
+</body>
+</html>
